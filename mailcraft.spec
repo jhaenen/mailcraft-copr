@@ -6,7 +6,7 @@
 %global __strip /bin/true
 
 Name:           mailcraft
-Version:        0.18.0
+Version:        0.19.0
 Release:        1%{?dist}
 Summary:        Mail, calendar and contacts program in pure Rust
 
@@ -83,5 +83,8 @@ appstreamcli validate --no-net --explain %{buildroot}%{_metainfodir}/%{app_id}.m
 %{_datadir}/icons/hicolor/*/apps/%{app_id}.*
 
 %changelog
+* Thu Dec 24 2026 MailCraft COPR bot <jasper@haenenweb.nl> - 0.19.0-1
+- Update to 0.19.0
+
 * Wed Dec 16 2026 blackhawk <jasper@haenenweb.nl> - 0.18.0-1
 - Initial package
